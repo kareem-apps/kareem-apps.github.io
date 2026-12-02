@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3",
-  "apk": "https://github.com/kareem-apps/kareem-apps.github.io/releases/download/v1.3/kareemtube.apk",
-  "sha256": "afbd0b19b1de615d4267f1334304302ddea845f871e7d8e8103bd09873c98c98",
-  "size": 56764778,
-  "notes": "Updates now pop up as soon as you open the app",
-  "notesAr": "التحديثات بتظهر أول ما تفتح التطبيق"
+  "versionCode": 6,
+  "versionName": "1.4",
+  "apk": "https://github.com/kareem-apps/kareem-apps.github.io/releases/download/v1.4/kareemtube.apk",
+  "sha256": "b7330a984dd3f940a02c16b103babece14c33614e1362138c6beb8ab94265095",
+  "size": 56765398,
+  "notes": "Downloads now start at the highest available quality and open the Downloading screen.",
+  "notesAr": "التنزيل بيبدأ بأعلى جودة متاحة وبيفتح صفحة جارٍ التنزيل مباشرة."
 }
